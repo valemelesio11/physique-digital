@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PHYSIQUE DIGITAL · Movement · Wellness · Physiotherapy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            warm: '#FAF8F5',
+            beige: '#EDE7DD',
+            olive: '#6B705C',
+            coffee: '#8C7A6B',
+            ink: '#2B2927',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { background-color: #FAF8F5; color: #2B2927; font-family: 'Plus Jakarta Sans', sans-serif; }
+    .font-display { font-family: 'Cormorant Garamond', serif; }
+  </style>
+</head>
+<body class="antialiased">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-warm/90 backdrop-blur border-b border-beige">
+    <div class="max-w-5xl mx-auto px-5 h-16 flex items-center justify-between">
+      <a href="#inicio" class="font-display text-2xl tracking-[0.2em] font-medium text-ink">PHYSIQUE</a>
+      <nav class="hidden md:flex gap-6 text-xs uppercase tracking-widest text-coffee">
+        <a href="#clases" class="hover:text-ink transition">Clases</a>
+        <a href="#horarios" class="hover:text-ink transition">Horarios</a>
+        <a href="#reservar" class="hover:text-ink transition">Reservar</a>
+        <a href="#mis-reservaciones" class="hover:text-ink transition">Mis reservaciones</a>
+        <a href="#contacto" class="hover:text-ink transition">Contacto</a>
+      </nav>
+      <a href="#reservar" class="px-4 py-2 bg-olive text-warm text-xs uppercase tracking-widest rounded-full hover:opacity-90 transition">Reservar</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="inicio" class="max-w-5xl mx-auto px-5 py-20 md:py-28 text-center">
+    <p class="text-xs uppercase tracking-[0.3em] text-coffee mb-4">Cancún, México</p>
+    <h1 class="font-display text-5xl md:text-7xl font-normal tracking-wide text-ink mb-6">
+      Movement · Wellness · Physiotherapy
+    </h1>
+    <p class="max-w-xl mx-auto text-sm md:text-base text-coffee leading-relaxed mb-10">
+      Un espacio boutique íntimo de grupos reducidos diseñado para fortalecer tu postura, despertar tu ritmo y liberar tu movimiento.
+    </p>
+    <div class="flex flex-wrap justify-center gap-4">
+      <a href="#reservar" class="px-8 py-3.5 bg-ink text-warm text-xs uppercase tracking-widest rounded-full hover:bg-olive transition">Reservar mi lugar</a>
+      <a href="#horarios" class="px-8 py-3.5 border border-ink/20 text-ink text-xs uppercase tracking-widest rounded-full hover:border-ink transition">Ver horarios</a>
+    </div>
+  </section>
+
+  <!-- Clases -->
+  <section id="clases" class="bg-beige/40 py-20">
+    <div class="max-w-5xl mx-auto px-5">
+      <div class="text-center mb-14">
+        <p class="text-xs uppercase tracking-[0.25em] text-coffee mb-2">Disciplinas</p>
+        <h2 class="font-display text-4xl md:text-5xl text-ink">Nuestras clases</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-warm p-8 rounded-2xl border border-beige">
+          <p class="text-[11px] uppercase tracking-widest text-olive mb-2">Strength · Endurance · Stability</p>
+          <h3 class="font-display text-2xl text-ink mb-3">STRONG POSTURE</h3>
+          <p class="text-sm text-coffee leading-relaxed">Clase enfocada en desarrollar fuerza, resistencia muscular, estabilidad y control corporal.</p>
+        </div>
+        <div class="bg-warm p-8 rounded-2xl border border-beige">
+          <p class="text-[11px] uppercase tracking-widest text-olive mb-2">Rhythm · Cardio · Coordination</p>
+          <h3 class="font-display text-2xl text-ink mb-3">DANCE WORKOUT</h3>
+          <p class="text-sm text-coffee leading-relaxed">Entrenamiento mediante baile, coreografías, coordinación y ejercicio cardiovascular.</p>
+        </div>
+        <div class="bg-warm p-8 rounded-2xl border border-beige">
+          <p class="text-[11px] uppercase tracking-widest text-olive mb-2">Mobility · Flexibility · Control</p>
+          <h3 class="font-display text-2xl text-ink mb-3">MOBILITY FLOW</h3>
+          <p class="text-sm text-coffee leading-relaxed">Sesión enfocada en movilidad articular, flexibilidad activa, control motor y movimientos fluidos.</p>
+        </div>
+      </div>
+      <div class="mt-10 flex flex-wrap justify-center gap-6 text-xs uppercase tracking-widest text-coffee">
+        <span>Duración: 50 min</span>
+        <span>•</span>
+        <span id="info-price">Precio: $100 MXN</span>
+        <span>•</span>
+        <span>Multinivel</span>
+        <span>•</span>
+        <span>Grupo reducido (5 personas)</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Horarios -->
+  <section id="horarios" class="max-w-5xl mx-auto px-5 py-20">
+    <div class="text-center mb-12">
+      <p class="text-xs uppercase tracking-[0.25em] text-coffee mb-2">Semana</p>
+      <h2 class="font-display text-4xl md:text-5xl text-ink">Horarios semanales</h2>
+    </div>
+    <div id="schedule-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+  </section>
+
+  <!-- Reservar -->
+  <section id="reservar" class="bg-beige/40 py-20">
+    <div class="max-w-xl mx-auto px-5">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.25em] text-coffee mb-2">Reservaciones</p>
+        <h2 class="font-display text-4xl md:text-5xl text-ink">Reserva tu lugar</h2>
+      </div>
+      <form id="booking-form" class="bg-warm p-7 md:p-9 rounded-3xl border border-beige space-y-5">
+        <div>
+          <label class="block text-xs uppercase tracking-widest text-coffee mb-2">Clase y horario</label>
+          <select id="booking-class" required class="w-full px-4 py-3 rounded-xl border border-beige bg-warm text-sm focus:outline-none focus:border-olive"></select>
+        </div>
+        <div>
+          <label class="block text-xs uppercase tracking-widest text-coffee mb-2">Nombre completo</label>
+          <input id="booking-name" type="text" required placeholder="Tu nombre y apellido" class="w-full px-4 py-3 rounded-xl border border-beige bg-warm text-sm focus:outline-none focus:border-olive" />
+        </div>
+        <div>
+          <label class="block text-xs uppercase tracking-widest text-coffee mb-2">Número de WhatsApp</label>
+          <input id="booking-phone" type="tel" required placeholder="Ej. 998 123 4567" class="w-full px-4 py-3 rounded-xl border border-beige bg-warm text-sm focus:outline-none focus:border-olive" />
+        </div>
+        <div>
+          <label class="block text-xs uppercase tracking-widest text-coffee mb-2">Método de pago</label>
+          <select id="booking-payment" class="w-full px-4 py-3 rounded-xl border border-beige bg-warm text-sm focus:outline-none focus:border-olive">
+            <option value="Transferencia bancaria">Transferencia bancaria</option>
+            <option value="Efectivo en estudio">Efectivo en estudio</option>
+          </select>
+        </div>
+        <div id="bank-info-box" class="text-xs text-coffee bg-beige/50 p-4 rounded-xl leading-relaxed">
+          <strong class="text-ink block mb-1">Datos para transferencia:</strong>
+          <span id="public-bank-details">Configúralos desde tu Panel Administrativo.</span>
+        </div>
+        <button type="submit" id="booking-btn" class="w-full py-3.5 bg-olive text-warm text-xs uppercase tracking-widest rounded-full hover:opacity-90 transition">Confirmar reservación</button>
+        <div id="booking-msg" class="hidden text-sm p-4 rounded-xl"></div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Mis reservaciones -->
+  <section id="mis-reservaciones" class="max-w-xl mx-auto px-5 py-20">
+    <div class="text-center mb-8">
+      <p class="text-xs uppercase tracking-[0.25em] text-coffee mb-2">Políticas</p>
+      <h2 class="font-display text-4xl text-ink mb-4">Políticas del estudio</h2>
+      <ul id="policies-list" class="text-sm text-coffee space-y-2 text-left bg-beige/30 p-6 rounded-2xl border border-beige">
+        <li>• Todas las clases requieren reservación previa.</li>
+        <li>• Cupo máximo de 5 personas por clase.</li>
+        <li>• Precio de $100 MXN por clase.</li>
+        <li>• Llegar cinco minutos antes.</li>
+        <li>• Las cancelaciones deben realizarse con al menos 8 horas de anticipación.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contacto & Footer -->
+  <footer id="contacto" class="border-t border-beige py-14 text-center">
+    <p class="font-display text-2xl tracking-[0.2em] text-ink mb-2">PHYSIQUE</p>
+    <p class="text-xs uppercase tracking-widest text-coffee mb-6">Cancún, México · Movement · Wellness · Physiotherapy</p>
+    <button onclick="openAdminModal()" class="inline-flex items-center gap-2 text-xs text-coffee hover:text-ink transition" title="Acceso Administradora">
+      <span>🔒</span> Panel Administrativo
+    </button>
+  </footer>
+
+  <!-- Admin Modal -->
+  <div id="admin-modal" class="hidden fixed inset-0 z-50 bg-ink/50 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-warm w-full max-w-2xl max-h-[90vh] overflow-y-auto rounded-3xl p-6 md:p-8 border border-beige">
+      <div class="flex justify-between items-center mb-6">
+        <h3 class="font-display text-3xl text-ink">Panel Administrativo</h3>
+        <button onclick="closeAdminModal()" class="text-coffee hover:text-ink text-xl">&times;</button>
+      </div>
+
+      <!-- Login View -->
+      <form id="admin-login-form" class="space-y-4">
+        <input id="admin-email" type="email" required placeholder="Correo de administradora" class="w-full px-4 py-3 rounded-xl border border-beige bg-warm text-sm" />
+        <input id="admin-pass" type="password" required placeholder="Contraseña" class="w-full px-4 py-3 rounded-xl border border-beige bg-warm text-sm" />
+        <button type="submit" class="w-full py-3 bg-ink text-warm text-xs uppercase tracking-widest rounded-full">Iniciar sesión</button>
+        <p id="admin-login-err" class="text-xs text-red-600 hidden"></p>
+      </form>
+
+      <!-- Dashboard View -->
+      <div id="admin-dashboard" class="hidden space-y-6">
+        <div class="flex justify-between items-center">
+          <span class="text-xs text-olive uppercase tracking-widest">Sesión activa</span>
+          <button onclick="logoutAdmin()" class="text-xs underline text-coffee">Cerrar sesión</button>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 text-center">
+          <div class="bg-beige/50 p-3 rounded-xl"><p class="text-[10px] uppercase text-coffee">Reservaciones</p><p id="stat-total" class="font-display text-2xl">0</p></div>
+          <div class="bg-beige/50 p-3 rounded-xl"><p class="text-[10px] uppercase text-coffee">Pagos pendientes</p><p id="stat-pending" class="font-display text-2xl">0</p></div>
+          <div class="bg-beige/50 p-3 rounded-xl"><p class="text-[10px] uppercase text-coffee">Ingresos</p><p id="stat-revenue" class="font-display text-2xl">$0</p></div>
+        </div>
+
+        <div>
+          <div class="flex justify-between items-center mb-3">
+            <h4 class="text-xs uppercase tracking-widest text-coffee">Reservaciones</h4>
+            <button onclick="exportCSV()" class="text-xs px-3 py-1 border border-ink/20 rounded-full">Exportar CSV</button>
+          </div>
+          <div id="admin-res-list" class="space-y-3 text-sm"></div>
+        </div>
+
+        <div class="border-t border-beige pt-5">
+          <h4 class="text-xs uppercase tracking-widest text-coffee mb-3">Datos bancarios</h4>
+          <textarea id="admin-bank-input" rows="2" class="w-full p-3 rounded-xl border border-beige text-sm mb-2" placeholder="Banco, titular, CLABE..."></textarea>
+          <button onclick="saveBankInfo()" class="px-5 py-2 bg-olive text-warm text-xs uppercase tracking-widest rounded-full">Guardar datos</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase Compat SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+  <script>
+    const firebaseConfig = {
+      apiKey: "AIzaSyDoY3gUksDenEPmy_60gXlYak51cvHOqHQ",
+      authDomain: "physique-9ad2c.firebaseapp.com",
+      databaseURL: "https://physique-9ad2c-default-rtdb.firebaseio.com",
+      projectId: "physique-9ad2c",
+      storageBucket: "physique-9ad2c.firebasestorage.app",
+      messagingSenderId: "232157677851",
+      appId: "1:232157677851:web:21a6b4ae5cc7783107ebbe",
+      measurementId: "G-JVSRL5KVHQ"
+    };
+
+    firebase.initializeApp(firebaseConfig);
+    const db = firebase.firestore();
+    const auth = firebase.auth();
+
+    const MAX_CAPACITY = 5;
+    const PRICE = 100;
+
+    const SCHEDULE = [
+      { id: 'lun-07', day: 'Lunes', time: '7:00 AM', name: 'Strong Posture' },
+      { id: 'lun-19', day: 'Lunes', time: '7:00 PM', name: 'Mobility Flow' },
+      { id: 'mar-19', day: 'Martes', time: '7:00 PM', name: 'Dance Workout' },
+      { id: 'mie-07', day: 'Miércoles', time: '7:00 AM', name: 'Mobility Flow' },
+      { id: 'mie-19', day: 'Miércoles', time: '7:00 PM', name: 'Strong Posture' },
+      { id: 'jue-19', day: 'Jueves', time: '7:00 PM', name: 'Dance Workout' },
+      { id: 'vie-07', day: 'Viernes', time: '7:00 AM', name: 'Strong Posture' },
+      { id: 'dom-08', day: 'Domingo', time: '8:00 AM', name: 'Mobility Flow' },
+      { id: 'dom-09', day: 'Domingo', time: '9:00 AM', name: 'Dance Workout' }
+    ];
+
+    let allReservations = [];
+
+    function renderSchedule() {
+      const grid = document.getElementById('schedule-grid');
+      const select = document.getElementById('booking-class');
+      grid.innerHTML = '';
+      select.innerHTML = '';
+
+      SCHEDULE.forEach(cls => {
+        const count = allReservations.filter(r => r.classId === cls.id && r.status !== 'cancelada').length;
+        const isFull = count >= MAX_CAPACITY;
+        const badgeText = isFull ? 'Lista de espera' : 'Disponible';
+        const badgeClass = isFull ? 'bg-beige text-coffee' : 'bg-olive/15 text-olive';
+
+        grid.innerHTML += `
+          <div class="bg-warm p-5 rounded-2xl border border-beige flex flex-col justify-between">
+            <div>
+              <p class="text-xs uppercase tracking-widest text-coffee">${cls.day} · ${cls.time}</p>
+              <h3 class="font-display text-2xl text-ink mt-1">${cls.name}</h3>
+            </div>
+            <div class="mt-4 flex items-center justify-between">
+              <span class="text-[11px] px-3 py-1 rounded-full ${badgeClass}">${badgeText}</span>
+              <a href="#reservar" onclick="document.getElementById('booking-class').value='${cls.id}'" class="text-xs underline text-ink">Elegir</a>
+            </div>
+          </div>`;
+
+        select.innerHTML += `<option value="${cls.id}">${cls.day} ${cls.time} — ${cls.name} (${badgeText})</option>`;
+      });
+    }
+
+    // Load settings
+    db.collection('settings').doc('general').onSnapshot(doc => {
+      if (doc.exists && doc.data().bankInfo) {
+        document.getElementById('public-bank-details').textContent = doc.data().bankInfo;
+        document.getElementById('admin-bank-input').value = doc.data().bankInfo;
+      }
+    });
+
+    // Listen to reservations when admin logged in
+    auth.onAuthStateChanged(user => {
+      if (user) {
+        document.getElementById('admin-login-form').classList.add('hidden');
+        document.getElementById('admin-dashboard').classList.remove('hidden');
+        db.collection('reservations').orderBy('createdAt', 'desc').onSnapshot(snap => {
+          allReservations = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+          renderSchedule();
+          renderAdminList();
+        });
+      } else {
+        document.getElementById('admin-login-form').classList.remove('hidden');
+        document.getElementById('admin-dashboard').classList.add('hidden');
+        renderSchedule();
+      }
+    });
+
+    document.getElementById('booking-payment').addEventListener('change', e => {
+      document.getElementById('bank-info-box').style.display = e.target.value === 'Transferencia bancaria' ? 'block' : 'none';
+    });
+
+    document.getElementById('booking-form').addEventListener('submit', async e => {
+      e.preventDefault();
+      const btn = document.getElementById('booking-btn');
+      const msg = document.getElementById('booking-msg');
+      btn.disabled = true;
+      btn.textContent = 'Guardando...';
+
+      const classId = document.getElementById('booking-class').value;
+      const cls = SCHEDULE.find(c => c.id === classId);
+      const code = 'PHY-' + Math.floor(1000 + Math.random() * 9000);
+
+      try {
+        await db.collection('reservations').add({
+          code,
+          classId,
+          className: `${cls.day} ${cls.time} — ${cls.name}`,
+          studentName: document.getElementById('booking-name').value.trim(),
+          phone: document.getElementById('booking-phone').value.trim(),
+          paymentMethod: document.getElementById('booking-payment').value,
+          paymentStatus: 'pendiente',
+          status: 'confirmada',
+          price: PRICE,
+          createdAt: firebase.firestore.FieldValue.serverTimestamp()
+        });
+        msg.className = 'text-sm p-4 rounded-xl bg-olive/15 text-ink block';
+        msg.innerHTML = `<strong>¡Reservación recibida!</strong><br>Tu código es <strong>${code}</strong> para <em>${cls.name}</em>.`;
+        document.getElementById('booking-form').reset();
+      } catch (err) {
+        msg.className = 'text-sm p-4 rounded-xl bg-red-50 text-red-700 block';
+        msg.textContent = 'Ocurrió un error al guardar. Intenta nuevamente.';
+      }
+      btn.disabled = false;
+      btn.textContent = 'Confirmar reservación';
+    });
+
+    function openAdminModal() { document.getElementById('admin-modal').classList.remove('hidden'); }
+    function closeAdminModal() { document.getElementById('admin-modal').classList.add('hidden'); }
+
+    document.getElementById('admin-login-form').addEventListener('submit', async e => {
+      e.preventDefault();
+      const err = document.getElementById('admin-login-err');
+      err.classList.add('hidden');
+      try {
+        await auth.signInWithEmailAndPassword(
+          document.getElementById('admin-email').value.trim(),
+          document.getElementById('admin-pass').value
+        );
+      } catch (error) {
+        err.textContent = 'Correo o contraseña incorrectos.';
+        err.classList.remove('hidden');
+      }
+    });
+
+    function logoutAdmin() { auth.signOut(); }
+
+    function renderAdminList() {
+      const active = allReservations.filter(r => r.status !== 'cancelada');
+      const pending = active.filter(r => r.paymentStatus === 'pendiente');
+      const paid = active.filter(r => r.paymentStatus === 'pagado');
+      document.getElementById('stat-total').textContent = active.length;
+      document.getElementById('stat-pending').textContent = pending.length;
+      document.getElementById('stat-revenue').textContent = '$' + (paid.length * PRICE);
+
+      const list = document.getElementById('admin-res-list');
+      list.innerHTML = allReservations.length ? '' : '<p class="text-xs text-coffee">Aún no hay reservaciones.</p>';
+
+      allReservations.forEach(r => {
+        list.innerHTML += `
+          <div class="bg-beige/40 p-4 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <p class="font-medium text-ink">${r.studentName} <span class="text-xs text-coffee">(${r.code})</span></p>
+              <p class="text-xs text-coffee">${r.className} · WhatsApp: ${r.phone}</p>
+              <p class="text-xs text-coffee">${r.paymentMethod} — <strong>${r.paymentStatus}</strong></p>
+            </div>
+            <div class="flex gap-2">
+              <button onclick="togglePay('${r.id}', '${r.paymentStatus}')" class="px-3 py-1 text-xs rounded-full bg-olive text-warm">${r.paymentStatus === 'pagado' ? 'Marcar pendiente' : 'Marcar pagado'}</button>
+              <button onclick="deleteRes('${r.id}')" class="px-3 py-1 text-xs rounded-full border border-red-300 text-red-700">Eliminar</button>
+            </div>
+          </div>`;
+      });
+    }
+
+    function togglePay(id, current) {
+      db.collection('reservations').doc(id).update({ paymentStatus: current === 'pagado' ? 'pendiente' : 'pagado' });
+    }
+    function deleteRes(id) {
+      if (confirm('¿Eliminar esta reservación?')) db.collection('reservations').doc(id).delete();
+    }
+    async function saveBankInfo() {
+      await db.collection('settings').doc('general').set({
+        bankInfo: document.getElementById('admin-bank-input').value.trim()
+      }, { merge: true });
+      alert('Datos bancarios actualizados.');
+    }
+    function exportCSV() {
+      let csv = 'Codigo,Alumna,WhatsApp,Clase,MetodoPago,EstadoPago\n';
+      allReservations.forEach(r => {
+        csv += `${r.code},"${r.studentName}",${r.phone},"${r.className}",${r.paymentMethod},${r.paymentStatus}\n`;
+      });
+      const blob = new Blob([csv], { type: 'text/csv' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'physique-reservaciones.csv';
+      a.click();
+    }
+  </script>
+</body>
+</html>
